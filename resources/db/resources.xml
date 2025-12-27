@@ -1,0 +1,3 @@
+<resources> 
+    <jsonData id="currency"            scope="glance" filename="currency.json"/>
+</resources>

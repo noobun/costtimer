@@ -1,0 +1,8 @@
+<settings>
+    <setting propertyKey="@Properties.appVersion" title="App Version">
+        <settingConfig type="alphaNumeric" readonly="true" maxLength="100"/>
+    </setting>
+    <setting propertyKey="@Properties.currency" title="@Strings.property_prompt" prompt="@Strings.property_prompt">
+        <settingConfig type="alphaNumeric" maxLength="100"/>
+    </setting>
+</settings>

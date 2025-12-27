@@ -1,0 +1,10 @@
+<properties>
+    <property id="currency" type="string">USD</property>
+    <property id="appVersion" type="string">0.0.1</property>
+    <property id="logging" type="number">1</property>
+    <!-- 
+        //1     -> Errors
+        //10    -> Info
+        //100   -> Debug 
+    -->
+</properties>
